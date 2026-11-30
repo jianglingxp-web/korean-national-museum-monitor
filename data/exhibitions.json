@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.1.0",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-11-30",
     "sourcePolicy": "official-museum-sites",
     "note": "Initial seed data; updater will preserve records when parsing fails.",
     "sourceHealth": [
@@ -11,9 +11,9 @@
         "status": "ok",
         "http": "200",
         "final_url": "https://vcm.museum.go.kr/MUSEUM/contents/M0202010000.do?menuId=current",
-        "discovered_count": 42,
+        "discovered_count": 40,
         "parser": "site-link-v2",
-        "warning": "checked 6 official pages"
+        "warning": "checked 5 official pages"
       },
       {
         "museum_id": "gyeongju",
@@ -41,7 +41,7 @@
         "status": "ok",
         "http": "200",
         "final_url": "https://jeonju.museum.go.kr/special.es?mid=a10201010000",
-        "discovered_count": 45,
+        "discovered_count": 44,
         "parser": "site-link-v2",
         "warning": "checked 12 official pages"
       },
@@ -91,7 +91,7 @@
         "status": "ok",
         "http": "200",
         "final_url": "https://cheongju.museum.go.kr/www/index.do",
-        "discovered_count": 36,
+        "discovered_count": 43,
         "parser": "site-link-v2",
         "warning": "checked 12 official pages"
       },
@@ -147,7 +147,7 @@
       }
     ],
     "sourceFailures": [],
-    "lastDiscoveryCount": 377
+    "lastDiscoveryCount": 381
   },
   "exhibitions": [
     {
@@ -189,7 +189,7 @@
       "type": "특별전",
       "source_url": "https://vcm.museum.go.kr/MUSEUM/contents/M0202030000.do?schM=view&menuId=past&exhiSpThemId=3529713&listType=list",
       "discovery": "seed",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isUpdated": true
     },
     {
@@ -204,7 +204,7 @@
       "important": true,
       "source_url": "https://vcm.museum.go.kr/MUSEUM/contents/M0202030000.do?schM=view&menuId=past&exhiSpThemId=3672087&listType=list",
       "discovery": "seed",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isUpdated": true
     },
     {
@@ -246,7 +246,7 @@
       "important": true,
       "source_url": "https://vcm.museum.go.kr/MUSEUM/contents/M0202020000.do?schM=view&menuId=upcomming&exhiSpThemId=3763677&listType=list",
       "discovery": "seed",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isUpdated": true
     },
     {
@@ -425,14 +425,14 @@
       "start": "2026-05-19",
       "end": "2026-11-29",
       "type": "특별전",
-      "source_url": "https://vcm.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3549792&listType=list",
+      "source_url": "https://vcm.museum.go.kr/MUSEUM/contents/M0202030000.do?schM=view&menuId=past&exhiSpThemId=3549792&listType=list",
       "id": "central--2026-05-19",
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
-      "isUpdated": false
+      "isUpdated": true
     },
     {
       "museum_id": "central",
@@ -446,7 +446,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -462,7 +462,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -478,7 +478,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -494,7 +494,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -510,7 +510,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -526,7 +526,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -542,7 +542,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -558,7 +558,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -574,7 +574,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -606,7 +606,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -750,7 +750,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -766,7 +766,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -782,7 +782,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -798,7 +798,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -814,7 +814,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -910,7 +910,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -926,7 +926,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -942,7 +942,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -958,7 +958,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -974,7 +974,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -990,7 +990,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1006,7 +1006,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1022,7 +1022,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1038,7 +1038,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1054,7 +1054,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1070,7 +1070,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1086,7 +1086,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1102,7 +1102,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1118,7 +1118,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1134,7 +1134,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1150,7 +1150,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1166,7 +1166,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1182,7 +1182,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1422,7 +1422,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1438,7 +1438,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1454,7 +1454,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1470,7 +1470,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1486,7 +1486,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1502,7 +1502,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1518,7 +1518,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1534,7 +1534,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1550,7 +1550,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1566,7 +1566,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1582,7 +1582,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -1758,7 +1758,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1774,7 +1774,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1790,7 +1790,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1806,7 +1806,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1822,7 +1822,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1838,7 +1838,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1854,7 +1854,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1870,7 +1870,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -1886,7 +1886,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2046,7 +2046,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2270,7 +2270,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2286,7 +2286,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2302,7 +2302,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2318,7 +2318,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2334,7 +2334,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2462,7 +2462,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2478,7 +2478,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2494,7 +2494,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2510,7 +2510,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2526,7 +2526,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2542,7 +2542,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2558,7 +2558,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2574,7 +2574,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2590,7 +2590,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2606,7 +2606,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2734,7 +2734,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2750,7 +2750,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2766,7 +2766,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2782,7 +2782,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2798,7 +2798,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2814,7 +2814,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -2862,7 +2862,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2878,7 +2878,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2894,7 +2894,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2910,7 +2910,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2926,7 +2926,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -2942,7 +2942,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3086,7 +3086,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3102,7 +3102,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3118,7 +3118,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3134,7 +3134,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3150,7 +3150,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3166,7 +3166,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3182,7 +3182,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3198,7 +3198,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3214,7 +3214,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3230,7 +3230,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3614,7 +3614,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3630,7 +3630,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3646,7 +3646,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3662,7 +3662,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3678,7 +3678,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3694,7 +3694,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3710,7 +3710,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3726,7 +3726,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3742,7 +3742,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3758,7 +3758,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -3950,7 +3950,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -3966,7 +3966,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -3982,7 +3982,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -3998,7 +3998,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -4014,7 +4014,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -4030,7 +4030,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -4046,7 +4046,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -4062,7 +4062,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -4094,7 +4094,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4110,7 +4110,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4126,7 +4126,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4142,7 +4142,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4174,7 +4174,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4190,7 +4190,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4206,7 +4206,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4222,7 +4222,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4334,7 +4334,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4350,7 +4350,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4382,7 +4382,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -4446,7 +4446,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4462,7 +4462,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4478,7 +4478,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4494,7 +4494,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4510,7 +4510,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4526,7 +4526,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4542,7 +4542,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4558,7 +4558,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4574,7 +4574,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4622,7 +4622,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4638,7 +4638,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4654,7 +4654,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4670,7 +4670,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4686,7 +4686,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4702,7 +4702,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4718,7 +4718,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4734,7 +4734,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4750,7 +4750,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4766,7 +4766,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4782,7 +4782,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4798,7 +4798,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4814,7 +4814,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4830,7 +4830,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4846,7 +4846,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4862,7 +4862,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4878,7 +4878,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4894,7 +4894,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4910,7 +4910,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4926,7 +4926,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4942,7 +4942,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4958,7 +4958,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4974,7 +4974,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -4990,7 +4990,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5006,7 +5006,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5022,7 +5022,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5038,7 +5038,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5054,7 +5054,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5070,7 +5070,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5086,7 +5086,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5102,7 +5102,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5118,7 +5118,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5134,7 +5134,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5150,7 +5150,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5166,7 +5166,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5182,7 +5182,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5198,7 +5198,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5214,7 +5214,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5230,7 +5230,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5246,7 +5246,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5262,7 +5262,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5278,7 +5278,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5294,7 +5294,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5310,7 +5310,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5326,7 +5326,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5342,7 +5342,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5358,7 +5358,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5374,7 +5374,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5390,7 +5390,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5406,7 +5406,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5422,7 +5422,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5438,7 +5438,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5454,7 +5454,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5470,7 +5470,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5486,7 +5486,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5502,7 +5502,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5518,7 +5518,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5534,7 +5534,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5550,7 +5550,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5566,7 +5566,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5582,7 +5582,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5598,7 +5598,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5614,7 +5614,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5630,7 +5630,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5646,7 +5646,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5662,7 +5662,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5678,7 +5678,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5694,7 +5694,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5710,7 +5710,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5790,7 +5790,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5806,7 +5806,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5822,7 +5822,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5838,7 +5838,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5854,7 +5854,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5870,7 +5870,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5886,7 +5886,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5902,7 +5902,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5918,7 +5918,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5934,7 +5934,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5950,7 +5950,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5966,7 +5966,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5982,7 +5982,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -5998,7 +5998,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6014,7 +6014,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6030,7 +6030,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6046,7 +6046,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6078,7 +6078,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6094,7 +6094,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6110,7 +6110,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6126,7 +6126,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6142,7 +6142,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6158,7 +6158,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6174,7 +6174,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6190,7 +6190,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6206,7 +6206,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6222,7 +6222,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6238,7 +6238,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6254,7 +6254,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6270,7 +6270,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6286,7 +6286,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6302,7 +6302,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6350,7 +6350,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6366,7 +6366,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6382,7 +6382,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6398,7 +6398,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6414,7 +6414,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6430,7 +6430,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6638,7 +6638,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6654,7 +6654,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6670,7 +6670,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6686,7 +6686,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6718,7 +6718,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6750,7 +6750,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6766,7 +6766,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6782,7 +6782,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6798,7 +6798,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6814,7 +6814,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6830,7 +6830,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6846,7 +6846,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6862,7 +6862,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6878,7 +6878,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6894,7 +6894,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6910,7 +6910,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6926,7 +6926,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -6942,7 +6942,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -6958,7 +6958,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -7150,7 +7150,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -7230,7 +7230,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7262,7 +7262,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7353,12 +7353,12 @@
       "start": "2026-10-31",
       "end": "2026-12-06",
       "type": "특별전",
-      "source_url": "https://gwangju.museum.go.kr/prog/permanentEstablishmentDisplay/kor/sub02_01/list.do;jsessionid=8ED8DD7220AFD0A3E5B092F3FB067C40",
+      "source_url": "https://gwangju.museum.go.kr/prog/permanentEstablishmentDisplay/kor/sub02_01/list.do;jsessionid=248F91F6B125F02F71A5608C5B3907EB",
       "id": "gwangju--2026-10-31",
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -7369,12 +7369,12 @@
       "start": "2026-10-31",
       "end": "2026-12-06",
       "type": "특별전",
-      "source_url": "https://gwangju.museum.go.kr/prog/specialDisplay/kor/sub02_02/s/new/list.do;jsessionid=8ED8DD7220AFD0A3E5B092F3FB067C40",
+      "source_url": "https://gwangju.museum.go.kr/prog/specialDisplay/kor/sub02_02/s/new/list.do;jsessionid=248F91F6B125F02F71A5608C5B3907EB",
       "id": "gwangju--2026-10-31",
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -7385,12 +7385,12 @@
       "start": "2026-10-31",
       "end": "2026-12-06",
       "type": "특별전",
-      "source_url": "https://gwangju.museum.go.kr/prog/dspyAlbum/kor/sub02_05/list.do;jsessionid=8ED8DD7220AFD0A3E5B092F3FB067C40",
+      "source_url": "https://gwangju.museum.go.kr/prog/dspyAlbum/kor/sub02_05/list.do;jsessionid=248F91F6B125F02F71A5608C5B3907EB",
       "id": "gwangju--2026-10-31",
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -7417,12 +7417,12 @@
       "start": "2026-10-31",
       "end": "2026-12-06",
       "type": "특별전",
-      "source_url": "https://gwangju.museum.go.kr/prog/eBook/kor/sub02_07_01/leafletMain/list.do;jsessionid=8ED8DD7220AFD0A3E5B092F3FB067C40",
+      "source_url": "https://gwangju.museum.go.kr/prog/eBook/kor/sub02_07_01/leafletMain/list.do;jsessionid=248F91F6B125F02F71A5608C5B3907EB",
       "id": "gwangju--2026-10-31",
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -7438,7 +7438,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7454,7 +7454,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7470,7 +7470,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7550,7 +7550,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7582,7 +7582,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7598,7 +7598,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7614,7 +7614,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7774,7 +7774,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7790,7 +7790,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7806,7 +7806,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7822,7 +7822,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7870,7 +7870,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7886,7 +7886,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7902,7 +7902,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7918,7 +7918,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -7982,7 +7982,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8014,7 +8014,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8030,7 +8030,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8046,7 +8046,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8062,7 +8062,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8078,7 +8078,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8094,7 +8094,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8142,7 +8142,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8158,7 +8158,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8174,7 +8174,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8190,7 +8190,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8222,7 +8222,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8233,12 +8233,12 @@
       "start": "2026-10-31",
       "end": "2026-12-06",
       "type": "특별전",
-      "source_url": "https://gwangju.museum.go.kr/prog/bbsArticle/BBSMSTR_000000001692/list.do;jsessionid=8ED8DD7220AFD0A3E5B092F3FB067C40",
+      "source_url": "https://gwangju.museum.go.kr/prog/bbsArticle/BBSMSTR_000000001692/list.do;jsessionid=248F91F6B125F02F71A5608C5B3907EB",
       "id": "gwangju--2026-10-31",
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -8254,7 +8254,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8398,7 +8398,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": true
     },
@@ -8414,7 +8414,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8430,7 +8430,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8446,7 +8446,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8462,7 +8462,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8478,7 +8478,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8494,7 +8494,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8526,7 +8526,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8542,7 +8542,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8558,7 +8558,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8574,7 +8574,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8590,7 +8590,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8606,7 +8606,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8622,7 +8622,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8638,7 +8638,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8654,7 +8654,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8670,7 +8670,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8686,7 +8686,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8702,7 +8702,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8718,7 +8718,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8734,7 +8734,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8750,7 +8750,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8766,7 +8766,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8782,7 +8782,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8798,7 +8798,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8814,7 +8814,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8830,7 +8830,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8846,7 +8846,7 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8862,7 +8862,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8878,7 +8878,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8894,7 +8894,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8910,7 +8910,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8926,7 +8926,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8942,7 +8942,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8958,7 +8958,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8974,7 +8974,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -8990,7 +8990,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9006,7 +9006,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9022,7 +9022,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9038,7 +9038,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9054,7 +9054,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9070,7 +9070,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9086,7 +9086,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9102,7 +9102,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9118,7 +9118,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9134,7 +9134,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9150,7 +9150,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9166,7 +9166,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9182,7 +9182,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9198,7 +9198,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9214,7 +9214,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9230,7 +9230,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9246,7 +9246,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9262,7 +9262,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9278,7 +9278,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9294,7 +9294,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9310,7 +9310,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9326,7 +9326,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9342,7 +9342,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9358,7 +9358,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9374,7 +9374,7 @@
       "title_zh": "",
       "important": true,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     },
@@ -9390,7 +9390,391 @@
       "title_zh": "",
       "important": false,
       "discovery": "auto",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "전시",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/menu.es?mid=a10200000000",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "특별전시",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/menu.es?mid=a10201000000",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "지난전시",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/menu.es?mid=a10201020000",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "글자 크게",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000#contents_body",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "글자 작게",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000#contents_body",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "공유하기",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "닫기",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000#share",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "인쇄",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000#contents_detail",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "도량道場으로의 귀환, 전주 서고사 나한",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&seq=1711&act=view",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "처음",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&nPage=1",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "이전",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&nPage=1",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "10",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&nPage=10",
+      "id": "jeonju-10-2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "23",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&nPage=23",
+      "id": "jeonju-23-2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "다음",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&nPage=2",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "jeonju",
+      "museum_zh": "국립전주박물관",
+      "title_ko": "마지막",
+      "start": "2026-09-16",
+      "end": "2026-11-29",
+      "type": "특별전",
+      "source_url": "https://jeonju.museum.go.kr/specialBefore.es?mid=a10201020000&nPage=23",
+      "id": "jeonju--2026-09-16",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "전시명우암 송시열의 마지막 당부 直 곧음 전시기간2026-12-23 ~ 2027-03-14 전시장소국립청주박물관 특별전시실(청명관) 첨부파일",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/speclExbiView.do?key=453&exbiNo=159&searchDeTy=after&pageUnit=10&searchCnd=all&searchKrwd=&pageIndex=1",
+      "id": "cheongju-2026-12-23-2027-03-14-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "​전시 환경 개선을 위해 미술실과 금관실을 임시 휴실합니다. 고고1,2실은 관람하실 수 있습니다. ● ​​휴실공간 미술실 · ​금관실 ● ​휴실기간 2026. 9. 29.(화)~12.27.(일) ● ​재개관일 2026. 12. 29.(화) 예정 ● 관람 가능한 전시실 - 상설전시실 고고실 -어린이박물관, 청련관(디지털대장",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/selectBbsNttView.do?key=482&bbsNo=1&nttNo=12343&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=",
+      "id": "cheongju-1-2-2026-9-29-12-27-2026-12-29-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "국민이 만든 대전환의 길 회복의 도약, 모두의 1년 홍보자료집 보기 국민추권정부 38대 대표 성과",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://www.mcst.go.kr/site/s_policy/govPolicy/performData.jsp?pTab=01",
+      "id": "cheongju-1-38-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "2026년 국립청주박물관 특별전 빛·울림·힘-금속, 감각을 깨우다 ㅇ 전시기간: 2026. 4. 28.(화)~8. 30.(일) ㅇ 전시장소: 국립청주박물관 특별전시실(청명관)",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/speclExbiView.do?key=453&exbiNo=158&searchDeTy=after&pageUnit=10&searchCnd=all&searchKrwd=&pageIndex=1",
+      "id": "cheongju-2026-2026-4-28-8-30-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "별관신축공사에 따른 출입제한 구역 알림 공사명 : 국립청주박물관 디지털문화관 건립공사 공사기간 : 2025년 4월 ~ 2026년 12월",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/selectBbsNttView.do?key=482&bbsNo=1&nttNo=12018&searchCtgry=&searchCnd=all&searchKrwd=&pageInd%20ex=1&integrDeptCode=",
+      "id": "cheongju-2025-4-2026-12-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "국립청주박물관 어린이박물관 성인답사안내 대상 : 교사, 연구자 등 운영기간 : 평일 09:30 ~ 17:30",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/selectBbsNttView.do?key=482&bbsNo=1&nttNo=12006&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=",
+      "id": "cheongju-09-30-17-30-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "국립청주박물관 카카오톡채널개시 청박의 전시, 교육, 문화행사 등 다양한 소식을 카톡으로 전해드립니다.",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/selectBbsNttView.do?key=482&bbsNo=1&nttNo=11724&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=",
+      "id": "cheongju--2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "우암 송시열 포스터 v7.jpg",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/downloadExbiFile.do?exbiAtchmnflNo=43",
+      "id": "cheongju-v7-jpg-2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "museum_id": "cheongju",
+      "museum_zh": "국립청주박물관",
+      "title_ko": "목록",
+      "start": "2026-12-23",
+      "end": "2027-03-14",
+      "type": "특별전",
+      "source_url": "https://cheongju.museum.go.kr/www/selectSpeclExbiList.do?key=453&searchDeTy=after&pageUnit=10&searchCnd=all&searchKrwd=&pageIndex=1",
+      "id": "cheongju--2026-12-23",
+      "title_zh": "",
+      "important": true,
+      "discovery": "auto",
+      "lastChecked": "2026-11-30",
       "isNew": true,
       "isUpdated": false
     }
